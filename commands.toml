@@ -1,11 +1,60 @@
-[package]
-name = "unified-cli"
-version = "0.1.0"
-edition = "2021"
+[[commands]]
+name = "grview [filter]"
+category = "Menu"
+description = "Displays this styled command menu (optional filter: system, ui, amd, nav)"
 
-[dependencies]
-comfy-table = "7.1"
-owo-colors = "4.0"
-serde = { version = "1.0", features = ["derive"] }
-toml = "0.8"
-dirs = "5.0"
+[[commands]]
+name = "varse <target>"
+category = "Nav"
+description = "Opens specific config files directly (varse home, varse wm, varse ui)"
+
+[[commands]]
+name = "synkora"
+category = "System"
+description = "Updates Arch (paru), rebuilds Nix Home Manager, and pulls GitHub dotfiles"
+
+[[commands]]
+name = "vexpurge"
+category = "System"
+description = "Wipes old Nix store generations and clears Arch package caches"
+
+[[commands]]
+name = "gitloom \"msg\""
+category = "System"
+description = "Commits and pushes your latest dotfiles & Rust tweaks to GitHub"
+
+[[commands]]
+name = "chromix <name>"
+category = "UI"
+description = "Swaps wallpaper, terminal palette, and interactive home/lockscreen themes"
+
+[[commands]]
+name = "fluxion"
+category = "UI"
+description = "Cleanly restarts your interactive Eww/AGS desktop widgets and bar"
+
+[[commands]]
+name = "aegislock <mode>"
+category = "UI"
+description = "Switches interactive lockscreen layout (focus, chill, or media)"
+
+[[commands]]
+name = "overvolt"
+category = "AMD"
+description = "Sets Ryzen 5600X to performance governor & RX 6600 XT to high-power gaming clocks"
+
+[[commands]]
+name = "zenith"
+category = "AMD"
+description = "Drops Ryzen 5600X & RX 6600 XT into quiet powersave mode"
+
+[[commands]]
+name = "equil"
+category = "AMD"
+description = "Resets Ryzen 5600X & RX 6600 XT back to stock balanced defaults"
+
+[[commands]]
+name = "pulsora"
+category = "AMD"
+description = "Shows live Ryzen CPU temps, RX 6600 XT VRAM/clocks, and Nix store size"
+
